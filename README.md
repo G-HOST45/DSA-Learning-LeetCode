@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/0217-contains-duplicate) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/2048-next-greater-numerically-balanced-number) |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 ## String
 |  |
@@ -46,10 +47,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1881-maximum-value-after-insertion](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/1881-maximum-value-after-insertion) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3090-maximum-length-substring-with-two-occurrences](https://github.com/G-HOST45/DSA-Learning-LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Array
 |  |
 | ------- |
